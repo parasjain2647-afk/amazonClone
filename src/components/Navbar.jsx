@@ -133,7 +133,7 @@ height="50px"
 
   <a href="#" className="classCart">
     <img
-      src="/images/icons/cart.jpeg"
+      src="/images/icons/Cart.jpeg"
       alt="Cart"
       height="30px"
     />
