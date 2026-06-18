@@ -1,0 +1,270 @@
+
+*{
+   margin: 0;
+   padding: 0;
+ }
+ body{
+   background-color: #EAEDED;
+   font-family: Arial, sans-serif;
+ }
+ 
+ .Navbar{
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   font-size: 10px;
+   background-color: #131921;
+   color: white;
+   padding: 1px 10px;
+   height: 60px;
+ }
+ .Navbar a{
+     text-decoration: none;
+     color: white;
+ }
+ .Logo{
+     max-width: 120px;
+ }
+ .Logo:hover{
+     outline: 1px solid white;
+ }
+ .classLoc{
+     display: flex;
+     align-items: center;
+     gap: 6px;
+     padding: 10px 8px;
+     min-width: 165px;
+ }
+ .classLoc:hover{
+     outline: 1px solid white;
+ }
+ .class{
+     display: flex;
+     align-items: center;
+     gap: 6px;
+     padding: 9px 8px;
+     max-width: 100px;
+ }
+ .class:hover{
+     outline: 1px solid white;
+ }
+ 
+ .classLang{
+     display: flex;
+     align-items: center;
+     gap: 6px;
+     padding: 15px 6px;
+     max-width: 40px;
+ }
+ .classLang:hover{
+     outline: 1px solid white;
+ }
+ .classCart{
+     display: flex;
+     align-items: center;
+     gap: 6px;
+     padding: 11px 8px;
+ }
+ .classCart:hover{
+     outline: 1px solid white;
+ }
+ 
+ .text{
+     display: flex;
+     flex-direction: column;
+     font-size: 12px;
+     line-height: 14px;
+ }
+ .small{
+     font-size: 11px;
+     opacity: 1;
+ }
+ 
+ .smallLoc{
+     font-size: 11px;
+     opacity: 0.8;
+ }
+ 
+ .big{
+     font-size: 14px;
+     font-weight: 700;
+ }   
+ 
+ .Search{
+     display: flex;
+     align-items: center;
+     flex: 1;
+     min-width: 510px;
+     background-color: white;
+     overflow: hidden;
+ }
+ .Search select{
+     border: none;
+     padding: 13px 1px;
+     background: #e6e6e6;
+     width: 50px;
+ }
+ .Search select:hover{
+     opacity: 0.7;
+ }
+ .Search_Input{
+     flex: 1;
+     padding: 10px;
+     border: none;
+     outline: none;
+ }
+ .Search img{
+     background-color: #febd69;
+     padding: 11px 14px;
+     width: 10px;    
+ }
+ .Search img:hover{
+     opacity: 0.9;
+ }
+ .ButtonsBar{
+     display: flex;
+     align-items: center;
+     gap: 16px;
+     background-color: #232f3e;
+     height: 25px;
+     padding: 10px 16px;
+     position: relative;
+         z-index: 5;
+ }
+ .ButtonsLinks{
+     text-decoration: none;
+     color: white;
+     font-size: 14px;
+     opacity: 0.9;
+     
+     padding: 10px 8px;
+     cursor: pointer;
+ }
+ .ButtonsLinks:hover{
+     outline: 1px solid white;
+ }
+ 
+ .Main{
+     display: flex;
+     flex-direction: column;
+ }
+ 
+ .All_Products{
+     display: grid; 
+     grid-template-columns: repeat(4, 1fr);
+     gap: 24px;
+     padding: 0px 12px;
+     max-width: 94%;
+     margin: 0 auto;
+     margin-left: 5px;
+ }
+ 
+ .Banner{
+     display: flex; 
+     gap: 0px;
+     overflow-x: auto;
+     overflow-y: hidden;
+     scroll-behavior: smooth;
+     position: relative;
+     z-index: 1;
+     margin-bottom: -300px;
+ }
+ .Banner a{
+     flex: 0 0 auto;
+ }
+ 
+ .Products{
+     background-color: white;
+     height: 500px;
+     width: 285px;
+     position: relative;
+     z-index: 2;
+ }
+ 
+ .grid{
+     display: grid;
+     gap: 10px;
+     grid-template-columns: repeat(2, 1fr);
+     margin: 12px 20px;
+     margin-bottom: 50px;
+ }
+ 
+ .Headings{
+         font-size: 20px;
+         font-weight: 700;
+         padding: 20px;
+         text-align: left;
+ }
+ 
+ .Sliders_Section{
+     max-width: 94%;
+     padding: 20px;
+     background-color: white;
+     margin: 25px auto;
+ }
+ 
+ .Sliders{
+     display: flex;
+     gap: 24px;
+     overflow-x: auto;
+     overflow-y: hidden;
+     scroll-behavior: smooth;
+ }
+ .Sliders a{
+     flex: 0 0 auto;
+ }
+ .Sponsored{
+     display: flex;
+     align-items: center;
+     background: white;
+     gap: 6px;
+     padding: 20px 20px;
+     max-width: 80%;
+     margin: 20px auto;
+     }
+ .Shop{
+     display: inline-block;
+     padding: 8px 16px;
+     background-color: #febd69;
+     color: black;
+     text-decoration: none;
+     font-weight: 700;
+     border-radius: 40px;
+ }
+ .New{
+     text-align: center;
+     background-color: white;
+     gap:2px;
+
+ }
+
+ .Footer {
+    background-color: #131921;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.Footer h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.Footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.BackToTop {
+    background-color: #37475A;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.BackToTop:hover {
+    background-color: #485769;
+}
